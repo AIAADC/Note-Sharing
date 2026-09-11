@@ -1,0 +1,28 @@
+# macOS metadata
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+.Spotlight-V100/
+.Trashes/
+.fseventsd/
+.TemporaryItems/
+.VolumeIcon.icns
+
+# Editor and note-app local settings
+.vscode/
+.idea/
+.obsidian/
+*.swp
+*.swo
+*~
+
+# Temporary files and local caches
+*.tmp
+*.temp
+~$*
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+node_modules/
